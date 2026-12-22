@@ -21,13 +21,17 @@ Hi! Welcome to my homepage. I’m **Peisong Wen (温佩松)**, a Postdoctoral Fe
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total `<a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>`google scholar citations `<strong><span id='total_cit'>`260000+`</strong></a>` (You can also use google scholar badge `<a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations">``</a>`). -->
 
 # 🔥 News
-- *2026.10*: &nbsp;🎉🎉 Our paper "Slot-JEPA: Object-Structured Prediction Interfaces for Latent World Models" is available on arXiv.
-- *2026.09*: &nbsp;🎉🎉 I received the ACM SIGMM China Doctoral Dissertation Award.
-- *2026.09*: &nbsp;🎉🎉 One paper is accepted by NeurIPS 2026.
-- *2026.07*: &nbsp;🎉🎉 One paper is accepted by ACM MM 2026.
-- *2026.05*: &nbsp;🎉🎉 One paper is accepted by ICML 2026.
-- *2026.02*: &nbsp;🎉🎉 One paper is accepted by CVPR 2026.
-- *2025.12*: &nbsp;🎉🎉 One paper is accepted by TPAMI, and two papers are accepted by AAAI 2026.
+- *2026.12*: &nbsp;🎉🎉 My dissertation was shortlisted for the [2026 CCF Doctoral Dissertation Incentive Program](https://www.ccf.org.cn/Awards/Awards/2026-12-17/958439.shtml).
+- *2026.12*: &nbsp;🎉🎉 ICLR 2027 accepted two of our papers, [Slot-JEPA](https://openreview.net/forum?id=pP6eBCqjLf) and [See More from Less](https://openreview.net/forum?id=ZMZN292Xwv).
+- *2026.11*: &nbsp;🎉🎉 Our paper [When 1+1 Backfires](https://arxiv.org/abs/2610.16615) received the **Outstanding Paper Award** at ACM MM 2026.
+- *2026.11*: &nbsp;🎉🎉 TPAMI accepted our paper [Variation-aware Temporal Correspondence](https://ieeexplore.ieee.org/document/11815797).
+- *2026.09*: &nbsp;🎉🎉 My dissertation received the ACM SIGMM China Doctoral Dissertation Award.
+- *2026.09*: &nbsp;🎉🎉 NeurIPS 2026 accepted our paper [CODI](https://arxiv.org/abs/2610.30639).
+- *2026.07*: &nbsp;🎉🎉 ACM MM 2026 accepted our paper [When 1+1 Backfires](https://arxiv.org/abs/2610.16615).
+- *2026.05*: &nbsp;🎉🎉 ICML 2026 accepted our paper [The Devil is in the Condition Numbers](https://arxiv.org/abs/2605.20749).
+- *2026.02*: &nbsp;🎉🎉 CVPR 2026 accepted our paper [From Static to Dynamic](https://arxiv.org/abs/2603.26597).
+- *2025.12*: &nbsp;🎉🎉 TPAMI accepted our paper [Cost-aware AUC Optimization](https://ieeexplore.ieee.org/document/11277400).
+- *2025.12*: &nbsp;🎉🎉 AAAI 2026 accepted two of our papers, [HiGFA](https://arxiv.org/abs/2511.12547) and [TuckA](https://arxiv.org/abs/2511.06859).
 
 <!--
 - *2025.09*: &nbsp;🎉🎉 One paper is accepted by NeurIPS 2025.
@@ -42,12 +46,12 @@ Hi! Welcome to my homepage. I’m **Peisong Wen (温佩松)**, a Postdoctoral Fe
 
 # 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/slot-jepa.jpg' alt="Overview of Slot-JEPA" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/slot-jepa.jpg' alt="Overview of Slot-JEPA" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Slot-JEPA: Object-Structured Prediction Interfaces for Latent World Models](https://arxiv.org/abs/2610.28074)
+[Slot-JEPA: Object-Structured Prediction Interfaces for Latent World Models](https://openreview.net/forum?id=pP6eBCqjLf)
 
-**Peisong Wen**, Qianqian Xu, Minye Lei, Siran Dai, Yang Liu, Qingming Huang. arXiv preprint, 2026. [\[Paper\]](https://arxiv.org/pdf/2610.28074) [\[Code\]](https://github.com/KID-7391/Slot-JEPA)
+**Peisong Wen**, Qianqian Xu, Minye Lei, Siran Dai, Yang Liu, Qingming Huang. International Conference on Learning Representations (**ICLR**), 2027. [\[Code\]](https://github.com/KID-7391/Slot-JEPA)
 
 </div>
 </div>
@@ -102,7 +106,9 @@ Yang Liu, Qianqian Xu, **Peisong Wen**, Siran Dai, Qingming Huang. IEEE/CVF Comp
 
 <!-- - [When the Future Becomes the Past: Taming Temporal Correspondence for Self-supervised Video Representation Learning](https://github.com), A, B, C, **CVPR 2020** -->
 
-- [When 1+1 Backfires: Rethinking Relevance-Diversity Balancing for Sample-Aware Visual Token Reduction](https://arxiv.org/abs/2610.16615), Yihang Huang, **Peisong Wen**, Chenhao Zhou, Difu Feng, Qianqian Xu. ACM International Conference on Multimedia (**ACM MM**), 2026.
+- [See More from Less: Sample-Efficient Generative Feedback for Fine-Grained Visual Understanding](https://openreview.net/forum?id=ZMZN292Xwv), Jiaxuan Zhang, Qianqian Xu, **Peisong Wen**, Boyu Han, Siran Dai, Yang Liu, Qingming Huang. International Conference on Learning Representations (**ICLR**), 2027.
+- [Variation-aware Temporal Correspondence for Self-Supervised Video Representation Learning](https://ieeexplore.ieee.org/document/11815797), Yang Liu, Qianqian Xu, **Peisong Wen**, Siran Dai, Qingming Huang. IEEE Transactions on Pattern Analysis and Machine Intelligence (**TPAMI**), Early Access, 2026.
+- [When 1+1 Backfires: Rethinking Relevance-Diversity Balancing for Sample-Aware Visual Token Reduction](https://arxiv.org/abs/2610.16615), Yihang Huang, **Peisong Wen**, Chenhao Zhou, Difu Feng, Qianqian Xu. ACM International Conference on Multimedia (**ACM MM**), 3541-3550, 2026. **(Outstanding Paper Award)**
 - [CODI: Improving Self-Supervised Vision Transformers with Cross Distillation](https://arxiv.org/abs/2610.30639), Siran Dai, Qianqian Xu, **Peisong Wen**, Yang Liu, Xiaochun Cao, Qingming Huang. Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2026. [\[Code\]](https://github.com/EldercatSAM/CODI)
 - [The Devil is in the Condition Numbers: Why is GLU Better than non-GLU Structure?](https://arxiv.org/abs/2605.20749), Xingyu Lyu, Qianqian Xu, Zhiyong Yang, **Peisong Wen**, Qingming Huang. International Conference on Machine Learning (**ICML**), 84030-84054, 2026. [\[Code\]](https://github.com/Zemdalk/GLU-NTK)
 - [From Static to Dynamic: Exploring Self-supervised Image-to-Video Representation Transfer Learning](https://arxiv.org/abs/2603.26597), Yang Liu, Qianqian Xu, **Peisong Wen**, Siran Dai, Xilin Zhao, Qingming Huang. IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**), 31250-31261, 2026. [\[Code\]](https://github.com/yafeng19/Co-Settle)
@@ -128,6 +134,8 @@ Yang Liu, Qianqian Xu, **Peisong Wen**, Siran Dai, Qingming Huang. IEEE/CVF Comp
 
 # 🎖 Honors and Awards
 
+- *2026.12* Finalist, [CCF Doctoral Dissertation Incentive Program](https://www.ccf.org.cn/Awards/Awards/2026-12-17/958439.shtml). (入围中国计算机学会博士学位论文激励计划)
+- *2026.11* ACM MM 2026 Outstanding Paper Award. (杰出论文奖)
 - *2026.09* ACM SIGMM China Doctoral Dissertation Award. (ACM SIGMM China 优秀博士学位论文奖)
 - *2025.08* China MM 2025 Best Paper. (最佳论文奖)
 - *2025.08* Outstanding Doctoral Dissertation Award of Beijing Society of Image and Graphics (BSIG). (北京图象图形学学会优秀博士学位论文奖)
